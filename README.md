@@ -1,31 +1,51 @@
-# Hi, I'm Rahul Karmakar 👋
-### Backend & DevOps Engineer | 3.5+ Years Experience
+# 🚀 Rahul Karmakar | Backend & DevOps Specialist
 
-[cite_start]I specialize in building scalable microservices and automating cloud-native infrastructure[cite: 3]. I am a recipient of the **'Mr. [cite_start]Perseverance' Award** for consistent performance and dedication[cite: 57].
+<p align="left">
+  <img src="https://img.shields.io/badge/Experience-3.5%2B%20Years-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Specialty-High--Performance%20Systems-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Award-Mr.%20Perseverance%202025-gold?style=for-the-badge" />
+</p>
 
----
-
-### 🚀 High-Impact Achievements
-- [cite_start]**Performance:** Boosted API performance by 60% by migrating to an event-driven architecture using **Kafka and gRPC**[cite: 25].
-- [cite_start]**Scalability:** Optimized infrastructure scalability by 40% through **Amazon EKS** and **Argo CD**[cite: 26].
-- [cite_start]**Optimization:** Enhanced analytics performance by 70% using **Redis** caching and batch loading via **Kafka**[cite: 24].
-- [cite_start]**Automation:** Achieved **99% automated deployments** using a GitOps workflow with **Argo CD and Kustomize**.
+### 👨‍💻 About Me 
+I am a **Software Developer** with over **3 years of experience** specializing in building scalable microservices and cloud-native infrastructure. I thrive at the intersection of robust backend engineering (Node.js/Django) and automated GitOps workflows.
 
 ---
 
-### 🛠 Tech Stack
-- [cite_start]**Languages:** Node.js, TypeScript, Python (Django)[cite: 47, 48].
-- [cite_start]**Infrastructure:** AWS (EKS, EC2, Lambda, S3), Docker, Kubernetes, Terraform[cite: 51, 52].
-- [cite_start]**Data & Ops:** Kafka, Redis, PostgreSQL, Prometheus, Grafana[cite: 53, 54].
+### 🏆 Key Impact Metrics
+* **Performance Optimization:** Boosted API performance by **60%** by migrating from REST to an event-driven architecture using **Kafka and gRPC**.
+* **Infrastructure Scalability:** Achieved a **40% improvement** in scalability by orchestrating containers on **Amazon EKS**.
+* **Deployment Reliability:** Reduced deployment failures to **less than 0.5%** by designing GitOps workflows using **Argo CD and Kustomize**.
+* **Analytics Speed:** Enhanced analytics service performance by **70%** via **Redis** caching and **Kafka** batch processing.
+
+---
+
+### 🛠 Tech Stack & Tools
+| Category | Tools |
+| :--- | :--- |
+| **Languages** | Node.js, TypeScript, Python (Django), JavaScript |
+| **Cloud & DevOps** | AWS (EKS, Lambda, S3, EC2), Kubernetes, Terraform, Argo CD, Helm |
+| **Data & Messaging** | Kafka, Redis, RabbitMQ, gRPC, GraphQL |
+| **Databases** | MongoDB, PostgreSQL, Elasticsearch |
+| **Observability** | Prometheus, Grafana |
+
+---
+
+### 🚀 Featured Projects
+* **Snap E (Public Electric Transport):** Optimized real-time analytics for 1,000+ users using event-driven patterns.
+* **Ero EV (On-Demand Charging):** Automated revenue cycles and billing, reducing manual errors by **95%**.
+* **X-Cars (E-Commerce):** Scaled backend deployments on AWS, reducing latency from **500ms to 150ms**.
 
 ---
 
 ### 📈 GitHub Stats
-![Rahul's Stats](https://github-readme-stats.vercel.app/api?username=Rahul2021karmakar&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul2021karmakar&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rahul2021karmakar&show_icons=true&theme=tokyonight&count_private=true" alt="Rahul's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul2021karmakar&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
 ---
 
 ### 📫 Let's Connect
-- [cite_start]**LinkedIn:** https://www.linkedin.com/in/rahul-karmakar-271214224/ [cite: 15]
-- [cite_start]**Kolkata, India** [cite: 7]
+- **LinkedIn:** [linkedin.com/in/rahul-karmakar-271214224](https://linkedin.com/in/rahul-karmakar-271214224)
+- **Email:** [rahul20karmakar2001@gmail.com](mailto:rahul20karmakar2001@gmail.com)
+- **Location:** Kolkata, India
